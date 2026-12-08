@@ -1,0 +1,48 @@
+{
+  "dataset": {
+    "total_compounds": 409,
+    "active_compounds": 263,
+    "inactive_compounds": 146,
+    "active_rate": 0.643,
+    "activity_threshold_ug_ml": 16.0,
+    "train_size": 327,
+    "test_size": 82,
+    "unique_scaffolds": 195,
+    "split_method": "Bemis-Murcko scaffold split (80/20)"
+  },
+  "best_model": "Random Forest",
+  "models": {
+    "Random Forest": {
+      "roc_auc": 0.7892,
+      "precision": 0.7544,
+      "recall": 0.8113,
+      "f1": 0.7818,
+      "confusion_matrix": [
+        [
+          15,
+          14
+        ],
+        [
+          10,
+          43
+        ]
+      ]
+    },
+    "XGBoost": {
+      "roc_auc": 0.7469,
+      "precision": 0.7455,
+      "recall": 0.7736,
+      "f1": 0.7593,
+      "confusion_matrix": [
+        [
+          15,
+          14
+        ],
+        [
+          12,
+          41
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+.venv/
+.chembl_cache/
+__pycache__/
+*.pyc
+*.csv.tmp

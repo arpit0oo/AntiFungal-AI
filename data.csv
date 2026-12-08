@@ -1,0 +1,410 @@
+smiles,mic_ug_ml,standard_type,source_organism,n_measurements,label,activity_label
+C=C(C(=O)C(C)(C)C)n1ccccc1=O,50.0,MIC,Candida albicans,1,0,Inactive
+C=C(C(=O)C(C)(C)C)n1cncn1,0.4,MIC,Candida albicans,1,1,Active
+C=C(C(=O)N1CCOCC1)c1ccc(Cl)cc1Cl,100.0,MIC,Candida albicans,1,0,Inactive
+C=C(C(=O)Nc1ccc(Cl)cc1)c1ccc(Cl)cc1Cl,100.0,MIC,Candida albicans,1,0,Inactive
+C=C(C(=O)c1ccc(-c2ccccc2)cc1)n1ccccc1=O,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(-c2ccccc2)cc1)n1cnc2ccccc2c1=O,100.0,MIC,Candida albicans,1,0,Inactive
+C=C(C(=O)c1ccc(-c2ccccc2)cc1)n1cncn1,0.4,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(C#N)cc1)n1cncn1,1.6,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(C(=O)OC)cc1)n1ccccc1=O,3.1,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(C)cc1)n1cncn1,0.2,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)N1C(=O)C=NC(=O)C1C,6.3,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)N1CC(=O)N=CC1=O,12.5,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1c(=O)ccc2ccccc21,3.1,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1c(=O)n(C)c2ccccc21,1.6,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1c(O)nc2ccccc21,6.3,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1cc(C(=O)OC)ccc1=O,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1cc(C)ccc1=O,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1cc(Cl)ccc1=O,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1ccccc1=O,1.6,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1cnc2ccccc2c1=O,0.1,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1cnccc1=O,0.4,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1cncn1,0.2,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1)n1ncc2ccccc2c1=O,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1Cl)c1ccc(Cl)cc1Cl,6.3,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1Cl)n1ccccc1=O,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(Cl)cc1Cl)n1cccn1,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(F)cc1)c1ccc(Cl)cc1Cl,3.1,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(F)cc1)n1cncn1,0.4,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(OC)cc1)n1cnc2ccccc2c1=O,1.6,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccc(OC)cc1)n1cncn1,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccccc1)n1cc(Cl)ccc1=O,6.3,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccccc1)n1ccccc1=O,6.3,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccccc1OC)n1ccccc1=O,3.1,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1ccco1)n1cncn1,0.8,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1cccs1)c1ccc(Cl)cc1,3.1,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1cccs1)c1ccccc1,1.6,MIC,Candida albicans,1,1,Active
+C=C(C(=O)c1cccs1)n1cncn1,0.4,MIC,Candida albicans,1,1,Active
+C=C(C(C)=O)n1cncn1,12.5,MIC,Candida albicans,1,1,Active
+C=C(C)C(=O)c1ccco1,25.0,MIC,Candida albicans,1,0,Inactive
+C=C(CCC(CO)C1CCC2(C)C3=C(CCC12C)C1(C)CCC(OC(=O)CC(C)(O)CC(=O)O)C(C)(C)C1CC3)C(C)C(=O)O,7.318010800000003,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+C=C(CN(C)C)C(=O)c1ccc(Cl)cc1,12.5,MIC,Candida albicans,1,1,Active
+C=C(Cc1ccccc1)C(=O)c1ccsc1,100.0,MIC,Candida albicans,1,0,Inactive
+C=C(Cl)CN1CC(OCC23CC4C(C)CCC4C4(C=O)CC2C=C(C(C)C)C43C(=O)O)OC(C)C(OC)C1,0.031,MIC,Candida albicans,6,1,Active
+C=C(Cn1c(=O)ccc2ccccc21)C(=O)c1ccc(Cl)cc1,25.0,MIC,Candida albicans,1,0,Inactive
+C=C(Cn1ccccc1=O)C(=O)c1ccc(-c2ccccc2)cc1,6.3,MIC,Candida albicans,1,1,Active
+C=C(Cn1ccccc1=O)C(=O)c1ccc(Cl)cc1,1.6,MIC,Candida albicans,1,1,Active
+C=C(Cn1ccccc1=O)C(=O)c1ccc(OC)cc1,25.0,MIC,Candida albicans,1,0,Inactive
+C=C(Cn1ccccc1=O)C(=O)c1ccsc1,50.0,MIC,Candida albicans,1,0,Inactive
+C=C(Cn1cccn1)C(=O)c1ccc(-c2ccccc2)cc1,6.3,MIC,Candida albicans,1,1,Active
+C=C(Cn1cnc2ccccc2c1=O)C(=O)c1ccc(Cl)cc1,3.1,MIC,Candida albicans,1,1,Active
+C=C(Cn1cncn1)C(=O)c1ccc(-c2ccccc2)cc1,1.6,MIC,Candida albicans,1,1,Active
+C=C(Cn1cncn1)C(=O)c1ccc(Cl)cc1,0.4,MIC,Candida albicans,1,1,Active
+C=C(Cn1cncn1)C(=O)c1ccc(OC)cc1,12.5,MIC,Candida albicans,1,1,Active
+C=C(Cn1cncn1)C(=O)c1ccsc1,12.5,MIC,Candida albicans,1,1,Active
+C=C(c1ccccc1OCc1cccc(Cl)c1)n1ccnc1,3.1,MIC,Candida albicans,1,1,Active
+C=C1C=C(C)C(CC)CC(=O)C(C)C(=O)C(O)(CO)CC(OC)=CC(C)C1,0.0014383342000000004,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+C=C1C=C(C)C(CC)OC(=O)C(C)C(=O)C(O)(CO)C(OC)C=CC(C)C1,64.0,MIC,Candida albicans,1,0,Inactive
+C=C1C=C(C)C(CC)OC(=O)C(C)C(=O)C(O)(CO)CC(SC)=CC(C)C1,64.0,MIC,Candida albicans,1,0,Inactive
+C=C1CC(C(=O)O)C(N)C1C,64.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(C(=O)O)C1N,256.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(N)C(C(=O)NC(CC(C)C)C(=O)O)C1,16.0,IC50,Candida albicans,1,1,Active
+C=C1CC(N)C(C(=O)NC)C1,32.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(N)C(C(=O)NO)C1,32.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(N)C(C(=O)O)C1,128.0,IC50,Candida albicans,3,0,Inactive
+C=C1CC(N)C(C(=O)O)C1C,128.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(N)C(C(=O)OC)C1,2.0,IC50,Candida albicans,1,1,Active
+C=C1CC(N)C(CO)C1,256.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(N)C(c2nnn[nH]2)C1,128.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(N)C1C(=O)O,256.0,IC50,Candida albicans,1,0,Inactive
+C=C1CC(NC(=O)C(N)CC(C)C)C(C(=O)O)C1,2.0,IC50,Candida albicans,1,1,Active
+C=C1CC(NC(=O)OC(C)(C)C)C(C(=O)O)C1,16.0,IC50,Candida albicans,1,1,Active
+C=C1CC(NCC)C(C(=O)O)C1,128.0,IC50,Candida albicans,1,0,Inactive
+C=C1CCC(C(=O)O)C(N)C1,16.0,IC50,Candida albicans,1,1,Active
+C=C1CCC(C(=O)O)C1N,32.0,IC50,Candida albicans,1,0,Inactive
+C=C1CCC(N)C(C(=O)O)C1,256.0,IC50,Candida albicans,1,0,Inactive
+C=C1CCOC2(C(O)C(C)(O)CO)NC(=O)C1(O)NC2=O,1000.0,MIC,Candida albicans,1,0,Inactive
+C=C1CCOC2C(=O)N(Cc3ccccc3)C1(O)C(=O)N2Cc1ccccc1,1000.0,MIC,Candida albicans,1,0,Inactive
+C=C1CNC(C(=O)O)C1,32.0,IC50,Candida albicans,1,0,Inactive
+C=C=C1CC(N)C(C(=O)O)C1,128.0,IC50,Candida albicans,1,0,Inactive
+C=CC1CC(N)C(C(=O)O)C1,128.0,IC50,Candida albicans,1,0,Inactive
+C=CCCCCC(=O)OCCC12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,0.06,MIC,Candida albicans,1,1,Active
+C=Cc1ccc(C(=O)OCCC23CC4C(C)CCC4C4(C=O)CC2C=C(C(C)C)C43C(=O)O)cc1,4.0,MIC,Candida albicans,1,1,Active
+CC(=O)CCC(=O)OCCC12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,8.0,MIC,Candida albicans,1,1,Active
+CC(=O)N1CCN(c2ccc(OCC3COC(Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1,7.805,MIC,Candida albicans,2,1,Active
+CC(=O)OC1CC2(C)C(CC(O)C3C4(C)CCC(O)C(C)C4CCC32C)C1=C(CCC=C(C)C)C(=O)O,16.0,MIC,Candida albicans,1,1,Active
+CC(=O)OC1CC2(C)C(CC(O)C3C4(C)CCC(O)C(C)C4CCC32C)C1C(CCC=C(C)C)C(=O)O,94.5,MIC,Candida albicans,2,0,Inactive
+CC(=O)OC1CC2(C)C(CC(O)C3C4(C)CCC(O)C(C)C4CCC32C)C1C(CCCC(C)C)C(=O)O,125.0,MIC,Candida albicans,1,0,Inactive
+CC(=O)OCC(=O)OCCC12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(=O)OCC1=C(C(=O)O)N2C(=O)C(NC(=O)COc3ccccc3)C2SC1,145.0,MIC,Candida albicans,1,0,Inactive
+CC(=O)OCC1=C(C(=O)O)N2C(=O)C(NC(=O)c3cccc(C(=O)c4cc(Cl)cc(C(=O)c5ccccc5O)c4O)c3O)C2SC1,14.23,MIC,Candida albicans,1,1,Active
+CC(=O)OCC1=C(C(=O)O)N2C(=O)C(NC(=O)c3cccc(Cc4cc(Cl)cc(Cc5ccccc5O)c4O)c3O)C2SC1,28.31,MIC,Candida albicans,1,0,Inactive
+CC(=O)Oc1ccc(Br)cc1Cc1cc(Cl)cc(Cc2cc(Br)ccc2OC(C)=O)c1OC(C)=O,145.0,MIC,Candida albicans,1,0,Inactive
+CC(=O)Oc1ccccc1Cc1cc(Cl)cc(Cc2ccccc2OC(C)=O)c1OC(C)=O,145.0,MIC,Candida albicans,1,0,Inactive
+CC(=O)c1cnc2ccc(-c3cc(Cl)c(O)c(Cl)c3)nc2c1NC1CCC(CN(C)C)CC1,0.1925352450000001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+CC(C(=O)c1ccc(Cl)cc1)n1ccccc1=O,100.0,MIC,Candida albicans,1,0,Inactive
+CC(C)(C)C#CC=CCN(Cc1ccccc1)c1cccc2c1CCC(=O)N2,53.968491801280024,IC50,Candida albicans,1,0,Inactive
+CC(C)(C)C#CC=CCNc1cccc2c1CCC(=O)N2,70.93240648368,IC50,Candida albicans,1,0,Inactive
+CC(C)(C)c1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,210.3,MIC,Candida albicans,2,0,Inactive
+CC(C)=CC(=O)OCCC12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,0.5,MIC,Candida albicans,1,1,Active
+CC(C)=CCCC(C)SCCC(C)=CCCC=C(C)CCC=C(C)CCC1OC1(C)C,9.829270000000006e-05,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CC(C)C(C(=O)O)N1C(=O)C(=CC=Cc2ccco2)SC1=S,6.914114202000001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CC(C)C(N)C(=O)OC1Cc2c(cccc2N(C)CC#CC#CC(C)(C)C)NC1=O,15.49835979780001,IC50,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(=O)C#CC(C)(C)C)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(=O)C#CCC2CCCC2)C13C(=O)O,0.06,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(=O)C#CCC2CCCCC2)C13C(=O)O,0.06,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(=O)C#Cc2ccccc2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(=O)CC2CCCCC2)C13C(=O)O,0.5,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(=O)CCC2CCCCC2)C13C(=O)O,0.5,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(=O)CCc2ccccc2)C13C(=O)O,16.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(O)C#CC(C)(C)C)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(O)C#CCC2CCCC2)C13C(=O)O,1.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(O)C#CCC2CCCCC2)C13C(=O)O,0.25,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(O)C#Cc2ccccc2)C13C(=O)O,0.25,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(O)CC2CCCCC2)C13C(=O)O,2.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(O)CCC2CCCCC2)C13C(=O)O,0.5,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(C(O)CCc2ccccc2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCO)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C(C)NC(=O)OC(C)(C)C)C13C(=O)O,32.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C(NC(=O)OC(C)(C)C)c2ccccc2)C13C(=O)O,4.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C2CCC(=O)N2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C2CCC2)C13C(=O)O,0.5,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C2CCCC2)C13C(=O)O,0.125,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C2CCCCC2)C13C(=O)O,0.06,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C2CCCN2C(=O)OC(C)(C)C)C13C(=O)O,16.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)C2CCN(C(=O)OC(C)(C)C)CC2)C13C(=O)O,8.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)CC(C)(C)C)C13C(=O)O,0.06,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)CCC(=O)O)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)CCN2CCCCC2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)CCNC(=O)OC(C)(C)C)C13C(=O)O,64.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)CCc2c[nH]c4ccccc24)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)CNC(=O)OC(C)(C)C)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)CSc2ccccc2)C13C(=O)O,0.5,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)Cc2ccc(Br)o2)C13C(=O)O,2.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)Cc2ccc(N(C)C)cc2)C13C(=O)O,1.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)Cc2ccco2)C13C(=O)O,2.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)Cc2csc4ccccc24)C13C(=O)O,8.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cc(C(=O)O)[nH]n2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cc4ccccc4o2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cc[n+]([O-])cc2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc(Br)cc2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc(C#N)cc2)C13C(=O)O,8.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc(Cl)cc2)C13C(=O)O,4.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc(Cl)nc2)C13C(=O)O,4.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc(F)cc2)C13C(=O)O,4.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc(I)cc2)C13C(=O)O,2.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc(S(N)(=O)=O)cc2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc([N+](=O)[O-])cc2Cl)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc4[nH]cnc4c2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccc4c(c2)OCO4)C13C(=O)O,2.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cccc(C#N)c2)C13C(=O)O,1.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cccc(C(=O)O)n2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccccc2)C13C(=O)O,32.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cccn2C)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cccnc2)C13C(=O)O,16.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2ccco2)C13C(=O)O,8.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cccs2)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cnc(O)nc2O)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cnc4ccccc4c2)C13C(=O)O,4.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2cncc(Br)c2)C13C(=O)O,4.0,MIC,Candida albicans,1,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CCOC(=O)c2nccc4ccccc24)C13C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(COC2CC4C(C(C)C)COC4C(C)O2)C13C(=O)O,0.001,MIC,Candida albicans,4,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(COC2CC4C(C)COC4C(C)O2)C13C(=O)O,0.001,MIC,Candida albicans,4,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(COC2CC4C(OCC4(C)C)C(C)O2)C13C(=O)O,0.001,MIC,Candida albicans,2,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(COC2CC4OC(C)(C)OC4C(C)O2)C13C(=O)O,0.0025,MIC,Candida albicans,2,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(COC2CC4OCC(C)C4C(C)O2)C13C(=O)O,0.001,MIC,Candida albicans,4,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(COC2OC(C)C4OCC(C)C4C2O)C13C(=O)O,0.375,MIC,Candida albicans,4,1,Active
+CC(C)C1=CC2CC3(C=O)C4CCC(C)C4CC2(CSC2CCCCC2)C13C(=O)O,0.094,MIC,Candida albicans,6,1,Active
+CC(C)CCC#CC(O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,1.0,MIC,Candida albicans,1,1,Active
+CC(C)CCC(=O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CC(C)CCC(O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,16.0,MIC,Candida albicans,1,1,Active
+CC(C)CCCC#CC(=O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,0.06,MIC,Candida albicans,1,1,Active
+CC(C)CCCCC(=O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,0.5,MIC,Candida albicans,1,1,Active
+CC(C)CCCCC(O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,1.0,MIC,Candida albicans,1,1,Active
+CC(C)CCOCCC12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,2.0,MIC,Candida albicans,1,1,Active
+CC(C)N(CC=CC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,1.2307557942000003,IC50,Candida albicans,1,1,Active
+CC(C)n1nc(-c2cc3cc(O)ccc3[nH]2)c2c(N)ncnc21,0.30526155000000005,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CC(n1cnc2cc(I)ccc2c1=O)C(O)(Cn1cncn1)c1ccc(F)cc1F,0.03,MIC,Candida albicans,1,1,Active
+CC1(C)CC(N)C(C(=O)O)C1,256.0,IC50,Candida albicans,1,0,Inactive
+CC1(N)CCCC1C(=O)O,64.0,IC50,Candida albicans,1,0,Inactive
+CC1=C(C#N)C(=O)N(C2CCS(=O)(=O)C2)C(=O)C1=Cc1ccco1,0.049218324400000006,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CC1=CC(C(=O)O)C(N)C1,32.0,IC50,Candida albicans,1,0,Inactive
+CC1=CC(N)C(C(=O)O)C1,8.0,IC50,Candida albicans,1,1,Active
+CC1C=C(C(=O)O)C(N)C1,16.0,IC50,Candida albicans,1,1,Active
+CC1C=CC=CC=CC=CC=CC=CC=CC(OC2OC(C)C(O)C(N)C2O)CC2OC(O)(CC(O)CC(O)C(O)CCC(O)CC(O)CC(=O)OC(C)C(C)C1O)CC(O)C2C(=O)O,4000.0,MIC,Candida albicans,1,0,Inactive
+CC1CC(N)C(C(=O)O)C1,4.0,IC50,Candida albicans,1,1,Active
+CC1CCC(C(=O)O)C1N,128.0,IC50,Candida albicans,1,0,Inactive
+CC1CCC(N)C1C(=O)O,12.0,IC50,Candida albicans,2,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)N(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,10.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)N(C)CCN(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,5.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NC(CCCCN)C(=O)OC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,1.25,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NC(CCCN=C(N)N)C(=O)OC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,5.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NC(Cc2c[nH]cn2)C(=O)OC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.312,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NC(Cc2ccccc2)C(=O)OC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,1.25,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,5.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NC2CC2)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.156,MIC,Candida albicans,3,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NC2CC2)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C=O)NC1=O,2.5195,MIC,Candida albicans,2,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCC(=O)OC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,1.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.625,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCC(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.321,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,1.25,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,5.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.0321,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,5.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,1,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCCCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,1,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCCCCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,1,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCCCCCCC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,1,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCCCCN(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,10.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCCCN(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,5.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCCN(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,1,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCN(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,10.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCCN(CC)CC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,1,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCN(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.156,MIC,Candida albicans,3,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCN(C)C)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C=O)NC1=O,2.578,MIC,Candida albicans,2,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCN(CC)CC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,10.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)NCCN)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,10.0,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)O)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.625,MIC,Candida albicans,3,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)O)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,0.3225,MIC,Candida albicans,4,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)OC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)OC)NC1=O,1.255,MIC,Candida albicans,2,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(=O)OC)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)OC)NC1=O,3.125,MIC,Candida albicans,2,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCCCN)NC(=O)C(CC(N)=O)NC(=O)C(CCN)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,2.5,MIC,Candida albicans,1,1,Active
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)(C)C)NC(=O)C(CCCCNC(=O)OCOC(=O)C(C)(C)C)NC(=O)C(CC(=O)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)(C)C)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,2,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)(C)C)NC(=O)C(CCCCNC(=O)OCOC(=O)C(C)(C)C)NC(=O)C(CC(=O)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)(C)C)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,2,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)C)NC(=O)C(CCCCNC(=O)OCOC(=O)C(C)C)NC(=O)C(CC(=O)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)C)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,2,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)C)NC(=O)C(CCCCNC(=O)OCOC(=O)C(C)C)NC(=O)C(CC(=O)O)NC(=O)C(CCNC(=O)OCOC(=O)C(C)C)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,2,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCNC(=O)OCc2oc(=O)oc2C)NC(=O)C(CCCCNC(=O)OCc2oc(=O)oc2C)NC(=O)C(CC(=O)O)NC(=O)C(CCNC(=O)OCc2oc(=O)oc2C)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,2,0,Inactive
+CC=C1NC(=O)C(C(C)O)NC(=O)C(CCNC(=O)OCc2oc(=O)oc2C)NC(=O)C(CCCCNC(=O)OCc2oc(=O)oc2C)NC(=O)C(CC(=O)O)NC(=O)C(CCNC(=O)OCc2oc(=O)oc2C)NC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCCC)COC(=O)C(C(O)CCl)NC(=O)C(C(O)C(=O)O)NC1=O,20.0,MIC,Candida albicans,2,0,Inactive
+CCC#CC#CCN(C)c1cccc2c1CCC(=O)N2,7.878487481279998,IC50,Candida albicans,1,1,Active
+CCC(C)C1NC(=O)C2CCCN2C(=O)C(Cc2ccccc2)N(C)C(=O)C(Cc2ccccc2)NC(=O)C(C(C)C)N(C)C(=O)C(C(C)CC)OC(=O)C(C(C)(C)O)N(C)C(=O)C(CC(C)C)NC(=O)C(C(C)C)N(C)C1=O,0.00022028819999999987,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CCC1COC2C(C)OC(OCC34CC5C(C)CCC5C5(C=O)CC3C=C(C(C)C)C54C(=O)O)C(O)C12,0.075,MIC,Candida albicans,4,1,Active
+CCC1COC2C(C)OC(OCC34CC5C(C)CCC5C5(C=O)CC3C=C(C(C)C)C54C(=O)O)CC12,0.001,MIC,Candida albicans,4,1,Active
+CCC=C(C(=O)c1ccc(Cl)cc1)n1ccccc1=O,100.0,MIC,Candida albicans,1,0,Inactive
+CCCC(N)CC(=O)O,256.0,IC50,Candida albicans,1,0,Inactive
+CCCCC#CC(=O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,0.06,MIC,Candida albicans,1,1,Active
+CCCCC#CC(O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,8.0,MIC,Candida albicans,1,1,Active
+CCCCC(NC)C(=O)NC(C(=O)O)C1OC(n2ccc(=O)[nH]c2=O)C(O)C1O,414.4150000000001,MIC,Candida albicans,1,0,Inactive
+CCCCC=C1CC(N)C(C(=O)O)C1,128.0,IC50,Candida albicans,1,0,Inactive
+CCCCCCC(=O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,0.25,MIC,Candida albicans,1,1,Active
+CCCCCCC(N)C(=O)NC(C(=O)O)C1OC(n2ccc(=O)[nH]c2=O)C(O)C1O,320.0,MIC,Candida albicans,6,0,Inactive
+CCCCCCC(O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,4.0,MIC,Candida albicans,1,1,Active
+CCCCCCCC(=O)NC(Cc1ccccc1)C(=O)NC(C(=O)NC(C(=O)O)C1OC(n2cc(C(=O)O)c(=O)[nH]c2=O)C(O)C1O)C(O)C(O)COC(N)=O,794.7680000000004,MIC,Candida albicans,1,0,Inactive
+CCCCCCCCCCC(C)C(O)C(C)C=C(C)C=C(C)C(=O)C(C)C=C(C)C(=O)OC(CO)C(O)C(O)C(=O)O,0.00035808120000000023,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CCCCCCCCCCC(N)C(=O)NC(C(=O)O)C1OC(n2ccc(=O)[nH]c2=O)C(O)C1O,80.0,MIC,Candida albicans,3,0,Inactive
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c(Cl)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c(N)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,1.17,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c(NC(=O)C(N)CO)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,1.5,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c(NC(=O)C(N)Cc2c[nH]cn2)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,2.0,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c(NC(=O)CC(N)C(=O)O)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,0.75,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c(NC(=O)CCC(N)C(=O)O)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,0.5,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c(NC(=O)CCN)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCNC(C)=O,1.56,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)c([N+](=O)[O-])c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(O)cc1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCNC(C)=O,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(OCC(=O)N(C)C)cc1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,0.75,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(OCC(=O)NCCCn2ccnc2)cc1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,1.5,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(OCC(=O)NCCN)cc1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,1.0,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(OCC(=O)O)c(NC(=O)CCN)c1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,0.5,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC(CC(=O)NC(C(=O)NC(C)C(=O)NC(Cc1ccc(OCC(=O)O)cc1)C(=O)NC(C(=O)N1CC(O)CC1C(=O)NC(C(=O)NC(C(=O)N1CCC(O)C1C(=O)NC(C(=O)NCC(=O)NC(C(N)=O)C(C)O)C(O)CC(N)=O)C(C)O)C(C)O)C(C)C)C(C)O)OC(=O)C(C)CCCN,0.5,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)c(NC(=O)CCC(=O)N3CCNCC3)c2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCN)C(=O)O1,1.0,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)c(NC(=O)CCC(=O)O)c2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCN)C(=O)O1,0.75,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)c(NC(=O)CCN)c2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCN)C(=O)O1,1.17,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCN)C(=O)O1,0.39,MIC,Candida albicans,4,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)C(N)CCCN)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)C2CCN2)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CCCCCN)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CCCCN)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CCCN)C(=O)O1,1.17,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CCN)C(=O)O1,0.39,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CN(C)C)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CN)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CNC)C(=O)O1,0.29500000000000004,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(=O)CO)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCC1CC(=O)NC(C(C)O)C(=O)NC(C)C(=O)NC(Cc2ccc(O)cc2)C(=O)NC(C(C)C)C(=O)N2CC(O)CC2C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)N2CCC(O)C2C(=O)NC(C(O)CC(N)=O)C(=O)NCC(=O)NC(C(C)O)C(=O)NC(CCCNC(C)=O)C(=O)O1,0.585,MIC,Candida albicans,2,1,Active
+CCCCCCCCCCCCCCC(N)C(=O)NC(C(=O)O)C1OC(n2ccc(=O)[nH]c2=O)C(O)C1O,320.0,MIC,Candida albicans,6,0,Inactive
+CCCCCCCCCCCCCCCCC(=O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CCCCCCCCCCCCCCCCC(O)C12CC3C(C)CCC3C3(C=O)CC1C=C(C(C)C)C32C(=O)O,128.0,MIC,Candida albicans,1,0,Inactive
+CCCCCCCCOc1ccc(C(=O)NC2CC(O)C(O)NC(=O)C3C(O)C(C)CN3C(=O)C(C(C)O)NC(=O)C(C(O)C(O)c3ccc(O)cc3)NC(=O)C3CC(O)CN3C(=O)C(C(C)O)NC2=O)cc1,1.0301390000000004,IC50,Candida albicans,1,1,Active
+CCCCCCCCOc1ccc(C(=O)NC2CCCNC(=O)C3C(O)C(C)CN3C(=O)C(C(C)O)NC(=O)C(CCc3ccc(O)cc3)NC(=O)C3CC(O)CN3C(=O)C(C(C)O)NC2=O)cc1,2.8984289999999997,IC50,Candida albicans,1,1,Active
+CCCCCCCCOc1ccc(C(=O)NC2CCCNC(=O)C3CC(O)CN3C(=O)C(C(C)O)NC(=O)C(CCc3ccc(O)cc3)NC(=O)C3CC(O)CN3C(=O)C(C(C)O)NC2=O)cc1,9.521160000000002,IC50,Candida albicans,1,1,Active
+CCCCCCCCOc1ccc(C(=O)NC2CCCNC(=O)C3CCCN3C(=O)C(C(C)O)NC(=O)C(CCc3ccc(O)cc3)NC(=O)C3CC(O)CN3C(=O)C(C(C)O)NC2=O)cc1,9.36117,IC50,Candida albicans,1,1,Active
+CCCCCN(CC=CC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,1.0994773405800005,IC50,Candida albicans,1,1,Active
+CCCCN(CC=CC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,0.35038971430000015,IC50,Candida albicans,1,1,Active
+CCCN(CC=CC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,0.6794716834800002,IC50,Candida albicans,1,1,Active
+CCCNC(CC(C)C)C(=O)NC(C(=O)O)C1OC(n2ccc(=O)[nH]c2=O)C(O)C1O,1106.1725000000001,MIC,Candida albicans,1,0,Inactive
+CCCOc1c2cccc1Cc1cc3cc(c1OCCC)Cc1cccc(c1OCCC)Cc1cc(cc(c1OCCC)C2)C(=O)NC(C)C(=O)NCCNCCNC(=O)C(C)NC3=O,128.0,MIC,Candida albicans,1,0,Inactive
+CCCOc1ccc(C(=O)OCCC23CC4C(C)CCC4C4(C=O)CC2C=C(C(C)C)C43C(=O)O)cc1,128.0,MIC,Candida albicans,1,0,Inactive
+CCN(C(=O)c1cc(-c2ccc(C)cc2)c(O)cc1O)c1ccc(CN2CCN(CC(O)(Cn3cncn3)c3ccc(F)cc3F)CC2)cc1,0.5052512800000001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CCN(CC=CC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,0.89945312694,IC50,Candida albicans,1,1,Active
+CCN1CCN(c2cc(N3CCN(C(=O)c4ccco4)CC3)c3c4c(onc24)-c2ccccc2C3=O)CC1,5.464718924000004,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CCNC(=O)c1noc(-c2cc(-c3ccc(C)cc3)c(O)cc2O)c1-c1ccc(CN2CCOCC2)cc1,0.20030166000000013,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1-c1ccc(CN2CCOCC2)cc1,0.2979520000000002,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CCOP(=O)(OCC)OC1Cc2c(cccc2N(C)CC#CC#CC(C)(C)C)NC1=O,0.7599872054400005,IC50,Candida albicans,1,1,Active
+CCOc1cc(C=C2C(=O)NC(=O)N(CCc3ccc(F)cc3)C2=O)ccc1O,22.185542320000003,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,0,Inactive
+CCn1cc(-c2ccc(Cl)cc2)c(C(c2ccc(Cl)cc2Cl)n2ccnc2)c1,2.7800000000000002,MIC,Candida albicans,2,1,Active
+CN(CC#CC#CC(C)(C)C)c1cccc2c1CC(N)C(=O)N2,12.289621358949999,IC50,Candida albicans,1,1,Active
+CN(CC#CC#CC(C)(C)C)c1cccc2c1CC(O)C(=O)N2,2.99859332247,IC50,Candida albicans,1,1,Active
+CN(CC#CC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,0.13993914531999999,IC50,Candida albicans,1,1,Active
+CN(CC#CC#CC(C)(C)O)c1cccc2c1CCC(=O)N2,213.22309420259998,IC50,Candida albicans,1,0,Inactive
+CN(CC=CC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,2.7726743408399996,IC50,Candida albicans,1,1,Active
+CN(CCCC#CC(C)(C)C)c1cccc2c1CCC(=O)N2,8.9504021409,IC50,Candida albicans,1,1,Active
+CN(Cc1ccc(C#CC(C)(C)C)cc1)c1cccc2c1CCC(=O)N2,7.222219347340003,IC50,Candida albicans,1,1,Active
+CN1CCC(F)(Cn2cnc(-c3ccc(F)cn3)c2-c2ccnc3[nH]ccc23)CC1,0.2614118400000001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CNC(=O)c1cccc(C(=O)c2cc(Cl)cc(C(=O)c3ccccc3O)c2O)c1O,119.56,MIC,Candida albicans,1,0,Inactive
+CNC(=O)c1cccc(Cc2cc(Cl)cc(Cc3ccccc3O)c2O)c1O,114.2,MIC,Candida albicans,1,0,Inactive
+CNC(=O)c1nn(C)c2c1C(C)(C)Cc1cnc(Nc3ccc(N4CCN(C)CC4)cc3)nc1-2,0.43064791000000024,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+CNC(CC(C)C)C(=O)NC1C(=O)NC(CC(N)=O)C(=O)NC2C(=O)NC3C(=O)NC(C(=O)NC(C(=O)O)c4cc(O)cc(O)c4-c4cc3ccc4O)C(O)c3ccc(c(Cl)c3)Oc3cc2cc(c3OC2OC(CO)C(O)C(O)C2OC2CC(C)(N)C(O)C(C)O2)Oc2ccc(cc2Cl)C1O,128.0,MIC,Candida albicans,1,0,Inactive
+CNc1ncnc2c1ncn2C1CC(CSCCC(N)C(=O)O)C(O)C1O,0.245,MIC,Candida albicans,2,1,Active
+COC(=O)C1C(O)CC(O)(CC(O)CC(O)C(O)CCC(O)CC(O)CC(=O)OC(C)C(C)C(O)C(C)C=CC#Cc2ccccc2)OC1CC(C=CC#Cc1ccccc1)OC1OC(C)C(O)C(N)C1O,1280000.0,MIC,Candida albicans,1,0,Inactive
+COC(=O)C1C(O)CC2(O)CC(O)CC(O)C(O)CCC(O)CC(O)CC(=O)OC(C)C(C)C(O)C(C)C=CC#Cc3ccc(cc3)-c3ccc(cc3)C#CC=CC(OC3OC(C)C(O)C(N)C3O)CC1O2,1280000.0,MIC,Candida albicans,1,0,Inactive
+COC(=O)C1C(O)CC2(O)CC(O)CC(O)C(O)CCC(O)CC(O)CC(=O)OC(C)C(C)C(O)C(C)C=CC=CC=CC=CC=CC=CC=CC(OC3OC(C)C(O)C(N)C3O)CC1O2,8000.0,MIC,Candida albicans,1,0,Inactive
+COC(=O)c1cccc(C(=O)c2cc(Cl)cc(C(=O)c3ccccc3O)c2O)c1O,125.3,MIC,Candida albicans,1,0,Inactive
+COC(=O)c1cccc(Cc2cc(Cl)cc(Cc3ccccc3O)c2O)c1O,117.43,MIC,Candida albicans,1,0,Inactive
+COC1CN(CC=C(C)C)CC(OCC23CC4C(C)CCC4C4(C=O)CC2C=C(C(C)C)C43C(=O)O)OC1C,0.375,MIC,Candida albicans,6,1,Active
+COC1CN(Cc2ccc(SC)cc2)CC(OCC23CC4C(C)CCC4C4(C=O)CC2C=C(C(C)C)C43C(=O)O)OC1C,0.063,MIC,Candida albicans,4,1,Active
+COCC(C(=O)c1ccc(OC)cc1)n1cnnc1,3.1,MIC,Candida albicans,1,1,Active
+CON=C(C(=O)NC1C(=O)N2C(C(=O)O)=C(COC(C)=O)CSC12)c1csc(N)n1,145.0,MIC,Candida albicans,1,0,Inactive
+COc1cc(C=C2SC(=O)N(CC(=O)Nc3ccccc3F)C2=O)cc(Cl)c1O,0.12010698912000001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,9.983233500000003,IC50,Candida albicans,2,1,Active
+COc1cc(C=CC(O)=CC(=O)C=Cc2ccc(O)cc2)ccc1O,15.226155,IC50,Candida albicans,1,1,Active
+COc1ccc(C(=O)C(CO)n2cnnc2)cc1,3.1,MIC,Candida albicans,1,1,Active
+COc1ccc(Cl)cc1C(=O)Nc1cccc(-c2ccc3nncn3n2)c1,2.2522555100000003,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+COc1ccc(OC)c(N2C(=O)C(=Cc3ccco3)C(=O)NC2=S)c1,2.86915025,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+CSc1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,8.07,MIC,Candida albicans,2,1,Active
+CSc1ccc(C(=O)OCCC23CC4C(C)CCC4C4(C=O)CC2C=C(C(C)C)C43C(=O)O)cc1,2.0,MIC,Candida albicans,1,1,Active
+CSc1ccc(CC(=O)OCCC23CC4C(C)CCC4C4(C=O)CC2C=C(C(C)C)C43C(=O)O)cc1,0.5,MIC,Candida albicans,1,1,Active
+Cc1c(-n2c(-c3ccc(Br)cc3)csc2=Nc2ccccc2)c(=O)n(-c2ccccc2)n1C,0.4124092440000002,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+Cc1c(-n2c(-c3ccc4ccccc4c3)csc2=Nc2ccccc2)c(=O)n(-c2ccccc2)n1C,0.13339216800000003,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+Cc1cc(C)n(Cc2ccc(C(=O)NN=Cc3ccc(-c4ccc([N+](=O)[O-])cc4)o3)o2)n1,1.5377883520000006,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+Cc1ccc(N2C(=O)NC(=O)C(=Cc3ccc([N+](=O)[O-])o3)C2=O)cc1,1.8944397290000003,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+Cc1ccc(OCCn2cccc2C=C2C(=O)NC(=O)N(Cc3ccco3)C2=O)cc1,23.357607656000013,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,0,Inactive
+Cc1ccc2c(-c3ccncc3)c(-c3ccc(F)cc3)nn2c1,0.021082129999999994,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+Cc1ccc2nc(NN=Cc3ccc([N+](=O)[O-])o3)nc(-c3ccccc3)c2c1,20.79233993600001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,0,Inactive
+Cc1ccccc1N1C(=O)C(=Cc2ccco2)C(=O)NC1=S,0.76182165,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+Cc1n[nH]c2ccc(-c3cc(OCC(N)Cc4ccccc4)cnc3-c3ccoc3)cc12,0.05518552,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+Cc1nc(N)sc1-c1ccnc(Nc2ccc(N3CCOCC3)cc2)n1,0.05158524000000003,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+Cc1occc1-c1nc(N)c(OCC(N)Cc2c[nH]c3ccccc23)cc1-c1cc2c(C)n[nH]c2cn1,0.9575277400000002,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+Clc1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,2.87,MIC,Candida albicans,2,1,Active
+Clc1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2cncn2)cc1,168.7,MIC,Candida albicans,2,0,Inactive
+Clc1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2cnnc2)cc1,146.3,MIC,Candida albicans,2,0,Inactive
+Clc1ccc(C(c2c[nH]cc2-c2ccc(-c3ccccc3)cc2)n2ccnc2)c(Cl)c1,12.475000000000001,MIC,Candida albicans,2,1,Active
+Clc1ccc(C(c2c[nH]cc2-c2ccc(-n3cccc3)cc2)n2ccnc2)c(Cl)c1,4.175000000000001,MIC,Candida albicans,2,1,Active
+Clc1ccc(C2(Cn3ccnc3)OCCc3ccccc32)cc1,32.0155,MIC,Candida albicans,4,0,Inactive
+Clc1ccc(C2(Cn3ccnc3)OCc3c(Cl)cc(Cl)cc32)c(Cl)c1,3.0,MIC,Candida albicans,4,1,Active
+Clc1ccc(C2(Cn3ccnc3)OCc3ccc(Cl)cc32)c(Cl)c1,32.0155,MIC,Candida albicans,4,0,Inactive
+Clc1ccc(C2(Cn3ccnc3)OCc3ccccc32)c(Cl)c1,16.0155,MIC,Candida albicans,4,0,Inactive
+Clc1ccc(C2(Cn3ccnc3)OCc3ccccc32)cc1,8.0155,MIC,Candida albicans,4,1,Active
+Clc1ccc(C2(Cn3cncn3)OCc3ccccc32)cc1,16.0155,MIC,Candida albicans,4,0,Inactive
+Clc1ccc(CC2(Cn3ccnc3)OCc3ccccc32)cc1,32.125,MIC,Candida albicans,4,0,Inactive
+Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1,1.16,MIC,Candida albicans,7,1,Active
+Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)cc1,3.1,MIC,Candida albicans,1,1,Active
+Clc1ccccc1C(c1ccccc1)(c1ccccc1)n1ccnc1,1.6,MIC,Candida albicans,1,1,Active
+Cn1cc(-c2ccc(Cl)cc2)c(C(c2ccc(Cl)cc2Cl)n2ccnc2)c1,3.92,MIC,Candida albicans,2,1,Active
+Cn1cc(C(=O)NN=Cc2c(O)ccc3ccccc23)ccc1=O,17.894559168000004,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,0,Inactive
+FC(F)(F)c1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,6.215,MIC,Candida albicans,2,1,Active
+Fc1ccc(C2(Cn3ccnc3)OCc3ccccc32)c(F)c1,32.0155,MIC,Candida albicans,4,0,Inactive
+N#Cc1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,27.25,MIC,Candida albicans,2,0,Inactive
+N#Cc1ccc2c(-c3ccncc3)c(-c3ccc(F)cc3)nn2c1,0.015244665499999999,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+N#Cc1ccn2c(-c3ccncc3)c(-c3ccc(F)cc3)nc2c1,0.0359899835,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+NC(=O)OCC(O)C(O)C(N)C(=O)NC(C(=O)O)C1OC(n2cc(C(=O)O)c(=O)[nH]c2=O)C(O)C1O,320.0,MIC,Candida albicans,4,0,Inactive
+NC(=O)c1cc[n+](CC2=C(C(=O)[O-])N3C(=O)C(NC(=O)C(c4ccccc4)S(=O)(=O)[O-])C3SC2)cc1,0.8961899280000004,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+NC(C(=O)O)C1OC(n2ccc(=O)[nH]c2=O)C(O)C1O,640.0,MIC,Candida albicans,3,0,Inactive
+NC1C=CCC1C(=O)O,0.5,IC50,Candida albicans,1,1,Active
+NC1C=CCCC1C(=O)O,0.03,IC50,Candida albicans,1,1,Active
+NC1C=CCOC1C(=O)O,64.0,IC50,Candida albicans,1,0,Inactive
+NC1CC(F)(F)CC1C(=O)O,128.0,IC50,Candida albicans,1,0,Inactive
+NC1CC(N)C(C(=O)O)C1,64.0,IC50,Candida albicans,1,0,Inactive
+NC1CC(O)CC1C(=O)O,128.0,IC50,Candida albicans,1,0,Inactive
+NC1CC2(CC1C(=O)O)OCCO2,32.0,IC50,Candida albicans,1,0,Inactive
+NC1CC2(CC2)CC1C(=O)O,32.0,IC50,Candida albicans,1,0,Inactive
+NC1CC=CCC1C(=O)O,128.0,IC50,Candida albicans,1,0,Inactive
+NC1CCC1C(=O)O,128.0,IC50,Candida albicans,1,0,Inactive
+NC1CCCC1C(=O)O,0.13,IC50,Candida albicans,1,1,Active
+NC1CCCC1C(F)(F)F,1.0,IC50,Candida albicans,1,1,Active
+NC1CCCC1P(=O)(O)O,256.0,IC50,Candida albicans,1,0,Inactive
+NC1CCCC1S(=O)(=O)O,256.0,IC50,Candida albicans,1,0,Inactive
+NC1CCCCC1C(=O)O,128.0,IC50,Candida albicans,1,0,Inactive
+NC1CCNC1C(=O)O,256.0,IC50,Candida albicans,1,0,Inactive
+NC1CCSC1C(=O)O,256.0,IC50,Candida albicans,1,0,Inactive
+NC1COCC1C(=O)O,32.0,IC50,Candida albicans,1,0,Inactive
+NC1CSCC1C(=O)O,64.0,IC50,Candida albicans,1,0,Inactive
+NOC(Cc1ccccc1)C(=O)NC(C(=O)O)C1OC(n2ccc(=O)[nH]c2=O)C(O)C1O,1351.2120000000002,MIC,Candida albicans,1,0,Inactive
+NS(=O)(=O)c1cc(C(=O)NC2CCSc3ccccc32)ccc1Cl,1.685499388,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+Nc1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,152.2,MIC,Candida albicans,2,0,Inactive
+Nc1nc(Nc2ccc(S(N)(=O)=O)cc2)n(C(=S)Nc2c(F)cccc2F)n1,0.19995962,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+O=C(C(=Cc1ccc(F)cc1)n1ccccc1=O)c1ccc(Cl)cc1,100.0,MIC,Candida albicans,1,0,Inactive
+O=C(C=Cc1ccc(O)cc1)CC(=O)C=Cc1ccc(O)cc1,12.33332,IC50,Candida albicans,1,1,Active
+O=C(CI)NCC(NC(=O)OC(F)(F)F)C(=O)O,15.0,MIC,Candida albicans,1,1,Active
+O=C(COP(=O)(O)O)N(O)CCCCOP(=O)(O)O,0.0015510287999999997,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+O=C(COc1ccccc1)NC1C(=O)N2C(C(=O)O)=C(COC(=O)c3cccc(C(=O)c4cc(Cl)cc(C(=O)c5ccccc5O)c4O)c3O)CSC12,6.47,MIC,Candida albicans,1,1,Active
+O=C(COc1ccccc1)NC1C(=O)N2C(C(=O)O)=C(COC(=O)c3cccc(Cc4cc(Cl)cc(Cc5ccccc5O)c4O)c3O)CSC12,5.86,MIC,Candida albicans,1,1,Active
+O=C(NN1C(=O)C(=CC=Cc2ccco2)SC1=S)c1ccncc1,4.995603432000001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+O=C(O)c1cccc(C(=O)c2cc(Cl)cc(C(=O)c3cccc(C(=O)O)c3O)c2O)c1O,19.12,MIC,Candida albicans,1,0,Inactive
+O=C(O)c1cccc(C(=O)c2cc(Cl)cc(C(=O)c3ccccc3O)c2O)c1O,3.7,MIC,Candida albicans,1,1,Active
+O=C(O)c1cccc(Cc2cc(Cl)cc(Cc3cccc(C(=O)O)c3O)c2O)c1O,16.51,MIC,Candida albicans,1,0,Inactive
+O=C(O)c1cccc(Cc2cc(Cl)cc(Cc3ccccc3O)c2O)c1O,1.43,MIC,Candida albicans,1,1,Active
+O=C(c1ccc(Cl)cc1)C(CO)n1cnc2ccccc2c1=O,0.8,MIC,Candida albicans,1,1,Active
+O=C1C(=CC=Cc2ccco2)SC(=S)N1NS(=O)(=O)c1ccccc1,8.173065992000002,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+O=[N+]([O-])c1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,14.864999999999998,MIC,Candida albicans,2,1,Active
+O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23,0.16339025191999998,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),1,1,Active
+OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,0.12,MIC,Candida albicans,1,1,Active
+OC1OC(Cn2cncn2)(c2ccc(Cl)cc2)c2ccccc21,64.0,MIC,Candida albicans,2,0,Inactive
+Oc1ccc(-c2c[nH]cc2C(c2ccc(Cl)cc2Cl)n2ccnc2)cc1,113.9,MIC,Candida albicans,2,0,Inactive
+Oc1ccc(Br)cc1Cc1cc(Cl)cc(Cc2cc(Br)ccc2O)c1O,115.0,MIC,Candida albicans,1,0,Inactive
+Oc1ccccc1Cc1cc(Cl)cc(Cc2ccccc2O)c1O,2.06,MIC,Candida albicans,1,1,Active
+Oc1ccccc1Cc1cccc(Cc2ccccc2O)c1O,145.0,MIC,Candida albicans,1,0,Inactive
+c1ccc(-c2ccc(C(c3ccccc3)n3ccnc3)cc2)cc1,4.145,MIC,Candida albicans,2,1,Active
+c1ccc(-c2ccc(C3(Cn4ccnc4)OCc4ccccc43)cc2)cc1,8.125,MIC,Candida albicans,4,1,Active
+c1ccc(-c2n[nH]cc2-c2ccnc3ccccc23)nc1,0.08850107500000001,IC50,Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast),2,1,Active
+c1ccc(C2(Cn3ccnc3)OCc3ccccc32)cc1,32.125,MIC,Candida albicans,4,0,Inactive
+c1ccc(C2(Cn3ccnc3)SCc3ccccc32)cc1,32.125,MIC,Candida albicans,4,0,Inactive
